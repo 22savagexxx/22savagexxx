@@ -46,3 +46,9 @@ describes it and the pinned repositories show how I build.
 - [**telegram-ask-mcp**](https://github.com/22savagexxx/telegram-ask-mcp) —
   an MCP server that lets any agent message you on Telegram, ask a question
   with buttons and wait for the answer.
+- [**vidlint**](https://github.com/22savagexxx/vidlint) — a linter for
+  video files: checks a video against a platform's upload spec (Reels,
+  Shorts, Telegram) and fixes what it can with the least re-encoding.
+- [**vidlint-mcp**](https://github.com/22savagexxx/vidlint-mcp) — the same
+  checks and fixes as MCP tools, plus a contact sheet so an agent can see
+  the video it is working on.
