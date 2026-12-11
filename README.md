@@ -40,3 +40,9 @@ describes it and the pinned repositories show how I build.
   paid-acquisition campaigns where the model makes the judgement calls and a
   Thompson-sampling optimizer does the math. Ships as a web app and as an
   MCP server.
+- [**claude-remote**](https://github.com/22savagexxx/claude-remote) — drive
+  Claude Code from Telegram. Every tool call passes a policy check, shell
+  commands wait for approval on your phone, credentials are off limits.
+- [**telegram-ask-mcp**](https://github.com/22savagexxx/telegram-ask-mcp) —
+  an MCP server that lets any agent message you on Telegram, ask a question
+  with buttons and wait for the answer.
